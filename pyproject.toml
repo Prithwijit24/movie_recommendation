@@ -1,0 +1,55 @@
+[project]
+name = "movie-recommender-stack"
+version = "0.1.0"
+description = "Deployment-ready movie recommendation system with classical, ML, and deep-learning recommenders."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "joblib>=1.4.2",
+    "jupyterlab>=4.4.6",
+    "matplotlib>=3.10.5",
+    "nbformat>=5.10.4",
+    "numpy<2.0",
+    "pandas>=2.2.3",
+    "plotly>=6.0.0",
+    "pyyaml>=6.0.2",
+    "scikit-learn>=1.7.1",
+    "scipy<1.11",
+    "seaborn>=0.13.2",
+    "streamlit>=1.48.1",
+]
+
+[project.optional-dependencies]
+deep = [
+    "torch>=2.6.0",
+]
+test = [
+    "pytest>=8.3.4",
+    "pytest-cov>=6.0.0",
+]
+
+[project.scripts]
+movie-recommender-train = "movie_recommender.pipeline.train:main"
+movie-recommender-app = "movie_recommender.app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/movie_recommender"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "main.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["movie_recommender"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

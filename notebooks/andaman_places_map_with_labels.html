@@ -1,0 +1,4453 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_08779d68f6c1f5ed09cf5b0ef20a10c8 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_08779d68f6c1f5ed09cf5b0ef20a10c8" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_08779d68f6c1f5ed09cf5b0ef20a10c8 = L.map(
+                "map_08779d68f6c1f5ed09cf5b0ef20a10c8",
+                {
+                    center: [11.667, 92.75],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 8,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_71018d8c4e0eae53706b1ad011458b2d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_71018d8c4e0eae53706b1ad011458b2d.addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var marker_89e0fad09c3c57af2a7322a8306bdddf = L.marker(
+                [11.6754, 92.747],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_248b7ec576aa0e83d7d4c400b797e574 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ae2f589b1ad49ba16e8a2129a8a7b8fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_480ea2b3456c1fe1a04ad88c4becf642 = $(`<div id="html_480ea2b3456c1fe1a04ad88c4becf642" style="width: 100.0%; height: 100.0%;">Cellular Jail</div>`)[0];
+                popup_ae2f589b1ad49ba16e8a2129a8a7b8fe.setContent(html_480ea2b3456c1fe1a04ad88c4becf642);
+            
+        
+
+        marker_89e0fad09c3c57af2a7322a8306bdddf.bindPopup(popup_ae2f589b1ad49ba16e8a2129a8a7b8fe)
+        ;
+
+        
+    
+    
+            marker_89e0fad09c3c57af2a7322a8306bdddf.bindTooltip(
+                `<div>
+                     Cellular Jail
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_89e0fad09c3c57af2a7322a8306bdddf.setIcon(icon_248b7ec576aa0e83d7d4c400b797e574);
+            
+    
+            var marker_0afb686004cc0f5e99b231304b31bc6e = L.marker(
+                [11.6754, 92.747],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_90652a41b3320cf1ba75aa2f6cdcfdfd = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eCellular Jail\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0afb686004cc0f5e99b231304b31bc6e.setIcon(div_icon_90652a41b3320cf1ba75aa2f6cdcfdfd);
+            
+    
+            var marker_a93d65bc4ede4bed0b4a4606f7d358bc = L.marker(
+                [11.9834, 92.9557],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_8d784a2a739c3547052ec114111919b6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e1aadead727e1a1cc4392232c97e7e33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8220f6fdac98f840fd92eb558a2bbbc6 = $(`<div id="html_8220f6fdac98f840fd92eb558a2bbbc6" style="width: 100.0%; height: 100.0%;">Radhanagar Beach</div>`)[0];
+                popup_e1aadead727e1a1cc4392232c97e7e33.setContent(html_8220f6fdac98f840fd92eb558a2bbbc6);
+            
+        
+
+        marker_a93d65bc4ede4bed0b4a4606f7d358bc.bindPopup(popup_e1aadead727e1a1cc4392232c97e7e33)
+        ;
+
+        
+    
+    
+            marker_a93d65bc4ede4bed0b4a4606f7d358bc.bindTooltip(
+                `<div>
+                     Radhanagar Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a93d65bc4ede4bed0b4a4606f7d358bc.setIcon(icon_8d784a2a739c3547052ec114111919b6);
+            
+    
+            var marker_7f853add25fe266278abd9b72045619d = L.marker(
+                [11.9834, 92.9557],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_89eca4958bbdd9fbf98913bae1dcd995 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eRadhanagar Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_7f853add25fe266278abd9b72045619d.setIcon(div_icon_89eca4958bbdd9fbf98913bae1dcd995);
+            
+    
+            var marker_ffbc8ff7f3768f9438156b4f5fa45077 = L.marker(
+                [12.0113, 92.9493],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_25761068db5ecbd01ed590b466e03d2a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_13f8b9d27321b19133a198696be38fff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc55ae7beda78ac9b2eaab8e61f11e46 = $(`<div id="html_bc55ae7beda78ac9b2eaab8e61f11e46" style="width: 100.0%; height: 100.0%;">Elephant Beach</div>`)[0];
+                popup_13f8b9d27321b19133a198696be38fff.setContent(html_bc55ae7beda78ac9b2eaab8e61f11e46);
+            
+        
+
+        marker_ffbc8ff7f3768f9438156b4f5fa45077.bindPopup(popup_13f8b9d27321b19133a198696be38fff)
+        ;
+
+        
+    
+    
+            marker_ffbc8ff7f3768f9438156b4f5fa45077.bindTooltip(
+                `<div>
+                     Elephant Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ffbc8ff7f3768f9438156b4f5fa45077.setIcon(icon_25761068db5ecbd01ed590b466e03d2a);
+            
+    
+            var marker_5e78f8a6d2eb32dd6aa75d79b8c8742e = L.marker(
+                [12.0113, 92.9493],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_24f1f688aec10fecb268edc30d7fa9af = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eElephant Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_5e78f8a6d2eb32dd6aa75d79b8c8742e.setIcon(div_icon_24f1f688aec10fecb268edc30d7fa9af);
+            
+    
+            var marker_71dda24be1d2d0074d7aecb9fab82b0c = L.marker(
+                [11.5056, 92.7009],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_fdafdebd66143d0ce9ae204f19269d1c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b51c61ec7f43e9dcd75a006cc3f7cbf8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77b79851e8ce2c9221d853f1fb26354c = $(`<div id="html_77b79851e8ce2c9221d853f1fb26354c" style="width: 100.0%; height: 100.0%;">Chidiya Tapu Beach</div>`)[0];
+                popup_b51c61ec7f43e9dcd75a006cc3f7cbf8.setContent(html_77b79851e8ce2c9221d853f1fb26354c);
+            
+        
+
+        marker_71dda24be1d2d0074d7aecb9fab82b0c.bindPopup(popup_b51c61ec7f43e9dcd75a006cc3f7cbf8)
+        ;
+
+        
+    
+    
+            marker_71dda24be1d2d0074d7aecb9fab82b0c.bindTooltip(
+                `<div>
+                     Chidiya Tapu Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_71dda24be1d2d0074d7aecb9fab82b0c.setIcon(icon_fdafdebd66143d0ce9ae204f19269d1c);
+            
+    
+            var marker_0e7eb5807ddf9e984ffabfdec26e4dd6 = L.marker(
+                [11.5056, 92.7009],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_fbacd9dd8ae1b6626649c4c9a609162d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eChidiya Tapu Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0e7eb5807ddf9e984ffabfdec26e4dd6.setIcon(div_icon_fbacd9dd8ae1b6626649c4c9a609162d);
+            
+    
+            var marker_5f0fef4831973dd11f4a9d94faf331db = L.marker(
+                [11.8669, 93.0234],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_c6734c7bcaf308d38d5267f418f8afc0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_78b56315b22ce7578c9a160dd72b6f2f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_389880741bcd5030dcf36a9bec6f0b9a = $(`<div id="html_389880741bcd5030dcf36a9bec6f0b9a" style="width: 100.0%; height: 100.0%;">Laxmanpur Beach No 1</div>`)[0];
+                popup_78b56315b22ce7578c9a160dd72b6f2f.setContent(html_389880741bcd5030dcf36a9bec6f0b9a);
+            
+        
+
+        marker_5f0fef4831973dd11f4a9d94faf331db.bindPopup(popup_78b56315b22ce7578c9a160dd72b6f2f)
+        ;
+
+        
+    
+    
+            marker_5f0fef4831973dd11f4a9d94faf331db.bindTooltip(
+                `<div>
+                     Laxmanpur Beach No 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5f0fef4831973dd11f4a9d94faf331db.setIcon(icon_c6734c7bcaf308d38d5267f418f8afc0);
+            
+    
+            var marker_648e29bee23aca5de384541041a9bccb = L.marker(
+                [11.8669, 93.0234],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_d7fd28b3ba86049a81e590a683053b3f = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eLaxmanpur Beach No 1\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_648e29bee23aca5de384541041a9bccb.setIcon(div_icon_d7fd28b3ba86049a81e590a683053b3f);
+            
+    
+            var marker_b6be8d09f4f91a25ed7793695e524bd5 = L.marker(
+                [11.8506, 93.0589],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_b317e4c75c920b603c7c9759d6e4c5cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f53b0570d3e8f8de71f1a780abed2b05 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e91e51c66734fbe9abb6d25d1f8602f2 = $(`<div id="html_e91e51c66734fbe9abb6d25d1f8602f2" style="width: 100.0%; height: 100.0%;">Bharatpur Beach, Neil Island</div>`)[0];
+                popup_f53b0570d3e8f8de71f1a780abed2b05.setContent(html_e91e51c66734fbe9abb6d25d1f8602f2);
+            
+        
+
+        marker_b6be8d09f4f91a25ed7793695e524bd5.bindPopup(popup_f53b0570d3e8f8de71f1a780abed2b05)
+        ;
+
+        
+    
+    
+            marker_b6be8d09f4f91a25ed7793695e524bd5.bindTooltip(
+                `<div>
+                     Bharatpur Beach, Neil Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b6be8d09f4f91a25ed7793695e524bd5.setIcon(icon_b317e4c75c920b603c7c9759d6e4c5cc);
+            
+    
+            var marker_3504968fa189b58b6537754bb318ebf8 = L.marker(
+                [11.8506, 93.0589],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_744fbe988c7364f6fab337bc8637a44d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eBharatpur Beach, Neil Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_3504968fa189b58b6537754bb318ebf8.setIcon(div_icon_744fbe988c7364f6fab337bc8637a44d);
+            
+    
+            var marker_61c7a3179c96d626af3871dfb2bd8ae4 = L.marker(
+                [11.8164, 93.0603],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_f309ac7d16ae47dfcf86061ec1c2232c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e5c1d301c8f546f88d13ce5781280173 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_692f397dabb1759d4caecc65e6202a54 = $(`<div id="html_692f397dabb1759d4caecc65e6202a54" style="width: 100.0%; height: 100.0%;">Sitapur Beach</div>`)[0];
+                popup_e5c1d301c8f546f88d13ce5781280173.setContent(html_692f397dabb1759d4caecc65e6202a54);
+            
+        
+
+        marker_61c7a3179c96d626af3871dfb2bd8ae4.bindPopup(popup_e5c1d301c8f546f88d13ce5781280173)
+        ;
+
+        
+    
+    
+            marker_61c7a3179c96d626af3871dfb2bd8ae4.bindTooltip(
+                `<div>
+                     Sitapur Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_61c7a3179c96d626af3871dfb2bd8ae4.setIcon(icon_f309ac7d16ae47dfcf86061ec1c2232c);
+            
+    
+            var marker_7bebe5088240f3c655bd68d089150309 = L.marker(
+                [11.8164, 93.0603],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_05382b871292f42e60c9f2eb2038d651 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eSitapur Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_7bebe5088240f3c655bd68d089150309.setIcon(div_icon_05382b871292f42e60c9f2eb2038d651);
+            
+    
+            var marker_3343f5251e714d5d6a3ebe2576be5560 = L.marker(
+                [11.9685, 93.0093],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_b01ebc161d212c119bb8a5421dd408e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_02b9c22d4bef65b53d04a3cf6de81883 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0dd7dc75c2ba718db24cfc094a41dceb = $(`<div id="html_0dd7dc75c2ba718db24cfc094a41dceb" style="width: 100.0%; height: 100.0%;">Vijay Nagar Beach</div>`)[0];
+                popup_02b9c22d4bef65b53d04a3cf6de81883.setContent(html_0dd7dc75c2ba718db24cfc094a41dceb);
+            
+        
+
+        marker_3343f5251e714d5d6a3ebe2576be5560.bindPopup(popup_02b9c22d4bef65b53d04a3cf6de81883)
+        ;
+
+        
+    
+    
+            marker_3343f5251e714d5d6a3ebe2576be5560.bindTooltip(
+                `<div>
+                     Vijay Nagar Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3343f5251e714d5d6a3ebe2576be5560.setIcon(icon_b01ebc161d212c119bb8a5421dd408e6);
+            
+    
+            var marker_361ff19e2110fa0a5c9aeb3f8d5ed511 = L.marker(
+                [11.9685, 93.0093],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_19fce52258bfa8b9bba15df8d2f4b032 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eVijay Nagar Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_361ff19e2110fa0a5c9aeb3f8d5ed511.setIcon(div_icon_19fce52258bfa8b9bba15df8d2f4b032);
+            
+    
+            var marker_709331aee90fd4a0986962bcb9aeb0d0 = L.marker(
+                [11.9665, 93.0068],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_c5fc99819b7ea7c2eb6430a60520c527 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a99fd4cc0c00f1961c17d517104f13b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b84a82dba01c7d467f4cdcb1444a76d = $(`<div id="html_1b84a82dba01c7d467f4cdcb1444a76d" style="width: 100.0%; height: 100.0%;">Govind Nagar Beach</div>`)[0];
+                popup_a99fd4cc0c00f1961c17d517104f13b8.setContent(html_1b84a82dba01c7d467f4cdcb1444a76d);
+            
+        
+
+        marker_709331aee90fd4a0986962bcb9aeb0d0.bindPopup(popup_a99fd4cc0c00f1961c17d517104f13b8)
+        ;
+
+        
+    
+    
+            marker_709331aee90fd4a0986962bcb9aeb0d0.bindTooltip(
+                `<div>
+                     Govind Nagar Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_709331aee90fd4a0986962bcb9aeb0d0.setIcon(icon_c5fc99819b7ea7c2eb6430a60520c527);
+            
+    
+            var marker_8ddf1aa1369302bcba4a846d04d3ec2e = L.marker(
+                [11.9665, 93.0068],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_137131ce84a5b13216d2836ed573d0a4 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eGovind Nagar Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_8ddf1aa1369302bcba4a846d04d3ec2e.setIcon(div_icon_137131ce84a5b13216d2836ed573d0a4);
+            
+    
+            var marker_6f1a9b0b320e54adb231a10975dca61d = L.marker(
+                [11.9612, 93.0374],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_650695335edb65c2d0e23e0dd605170c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bae56fc940cc9d93128091bad5246832 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c45a5d8374c30cee66e57f797aaa2ea = $(`<div id="html_9c45a5d8374c30cee66e57f797aaa2ea" style="width: 100.0%; height: 100.0%;">Kala Pathar Beach</div>`)[0];
+                popup_bae56fc940cc9d93128091bad5246832.setContent(html_9c45a5d8374c30cee66e57f797aaa2ea);
+            
+        
+
+        marker_6f1a9b0b320e54adb231a10975dca61d.bindPopup(popup_bae56fc940cc9d93128091bad5246832)
+        ;
+
+        
+    
+    
+            marker_6f1a9b0b320e54adb231a10975dca61d.bindTooltip(
+                `<div>
+                     Kala Pathar Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6f1a9b0b320e54adb231a10975dca61d.setIcon(icon_650695335edb65c2d0e23e0dd605170c);
+            
+    
+            var marker_7bfca00571c7f5f072c439cb7137cf20 = L.marker(
+                [11.9612, 93.0374],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_328f8dfb1a4e9960a91f9ec70a6a7f76 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eKala Pathar Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_7bfca00571c7f5f072c439cb7137cf20.setIcon(div_icon_328f8dfb1a4e9960a91f9ec70a6a7f76);
+            
+    
+            var marker_197c86b0ed4f166d2518899ac5da6b1d = L.marker(
+                [11.83, 93.04],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_7d64682f75dfe3f4c8b3e293c8cbb437 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3187cc321d1a7466294446fda3d9b109 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0377a4ee1e75891d301f74cf1cc56cd1 = $(`<div id="html_0377a4ee1e75891d301f74cf1cc56cd1" style="width: 100.0%; height: 100.0%;">Shaheed Dweep</div>`)[0];
+                popup_3187cc321d1a7466294446fda3d9b109.setContent(html_0377a4ee1e75891d301f74cf1cc56cd1);
+            
+        
+
+        marker_197c86b0ed4f166d2518899ac5da6b1d.bindPopup(popup_3187cc321d1a7466294446fda3d9b109)
+        ;
+
+        
+    
+    
+            marker_197c86b0ed4f166d2518899ac5da6b1d.bindTooltip(
+                `<div>
+                     Shaheed Dweep
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_197c86b0ed4f166d2518899ac5da6b1d.setIcon(icon_7d64682f75dfe3f4c8b3e293c8cbb437);
+            
+    
+            var marker_d0d619d17520eaa3856caefdf55f2740 = L.marker(
+                [11.83, 93.04],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_b69cdc34005cbff422f63f326210358d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eShaheed Dweep\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d0d619d17520eaa3856caefdf55f2740.setIcon(div_icon_b69cdc34005cbff422f63f326210358d);
+            
+    
+            var marker_8dcf45f22a0f5faf6888023e267f6795 = L.marker(
+                [11.969, 93.001],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_c07d45951c34ef2682ec61975959bfa3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5a3702d370935076e0bd0241e78c0879 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06ebaaf832085fa4f4947b941f0fdb46 = $(`<div id="html_06ebaaf832085fa4f4947b941f0fdb46" style="width: 100.0%; height: 100.0%;">Swaraj Dweep</div>`)[0];
+                popup_5a3702d370935076e0bd0241e78c0879.setContent(html_06ebaaf832085fa4f4947b941f0fdb46);
+            
+        
+
+        marker_8dcf45f22a0f5faf6888023e267f6795.bindPopup(popup_5a3702d370935076e0bd0241e78c0879)
+        ;
+
+        
+    
+    
+            marker_8dcf45f22a0f5faf6888023e267f6795.bindTooltip(
+                `<div>
+                     Swaraj Dweep
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8dcf45f22a0f5faf6888023e267f6795.setIcon(icon_c07d45951c34ef2682ec61975959bfa3);
+            
+    
+            var marker_60b4f71c9774cfca36f963d04eb02531 = L.marker(
+                [11.969, 93.001],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_ed7dd3dca775c4dce5445761dcdb92e3 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eSwaraj Dweep\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_60b4f71c9774cfca36f963d04eb02531.setIcon(div_icon_ed7dd3dca775c4dce5445761dcdb92e3);
+            
+    
+            var marker_86161c3aa9e4c5f81ca80b21777c3d5b = L.marker(
+                [12.14, 92.8],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_8e485c7c563eefecb6011f80c3e531d4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f8c04bf37dc3e4ca110d2036661d690 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d99fc1330d20321ff417b5558be2659d = $(`<div id="html_d99fc1330d20321ff417b5558be2659d" style="width: 100.0%; height: 100.0%;">Baratang</div>`)[0];
+                popup_8f8c04bf37dc3e4ca110d2036661d690.setContent(html_d99fc1330d20321ff417b5558be2659d);
+            
+        
+
+        marker_86161c3aa9e4c5f81ca80b21777c3d5b.bindPopup(popup_8f8c04bf37dc3e4ca110d2036661d690)
+        ;
+
+        
+    
+    
+            marker_86161c3aa9e4c5f81ca80b21777c3d5b.bindTooltip(
+                `<div>
+                     Baratang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_86161c3aa9e4c5f81ca80b21777c3d5b.setIcon(icon_8e485c7c563eefecb6011f80c3e531d4);
+            
+    
+            var marker_12d8030fcdd2ecebd8a07e9def83f3f8 = L.marker(
+                [12.14, 92.8],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_cec6b05c4be460b6adad7bfff42218af = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eBaratang\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_12d8030fcdd2ecebd8a07e9def83f3f8.setIcon(div_icon_cec6b05c4be460b6adad7bfff42218af);
+            
+    
+            var marker_c165bc193a959c24d7c13eef6eada914 = L.marker(
+                [11.7164, 92.7339],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_15ed20518f9d92d59a55f86a354e0875 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad9a9846e78d46c02442844f98f909d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24eba6b2e3d03268807ff9d098a6ead5 = $(`<div id="html_24eba6b2e3d03268807ff9d098a6ead5" style="width: 100.0%; height: 100.0%;">Mount Manipur National Park</div>`)[0];
+                popup_ad9a9846e78d46c02442844f98f909d4.setContent(html_24eba6b2e3d03268807ff9d098a6ead5);
+            
+        
+
+        marker_c165bc193a959c24d7c13eef6eada914.bindPopup(popup_ad9a9846e78d46c02442844f98f909d4)
+        ;
+
+        
+    
+    
+            marker_c165bc193a959c24d7c13eef6eada914.bindTooltip(
+                `<div>
+                     Mount Manipur National Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c165bc193a959c24d7c13eef6eada914.setIcon(icon_15ed20518f9d92d59a55f86a354e0875);
+            
+    
+            var marker_6204b308c7cffbf952f4ca20fa00c5f7 = L.marker(
+                [11.7164, 92.7339],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_ada694b6d2369f4844df26b755a62983 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMount Manipur National Park\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6204b308c7cffbf952f4ca20fa00c5f7.setIcon(div_icon_ada694b6d2369f4844df26b755a62983);
+            
+    
+            var marker_56f86595eed360326f2c30d25f5d81a9 = L.marker(
+                [11.7222, 92.7328],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_d95b3550bd09b37bb8a0dfeaeda8c1e0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cc3acf527be61dd65a7e99421df693ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2a6c5c41fda0de399232c9ab50f10a8 = $(`<div id="html_a2a6c5c41fda0de399232c9ab50f10a8" style="width: 100.0%; height: 100.0%;">Mount Manipur (Mount Harriet peak)</div>`)[0];
+                popup_cc3acf527be61dd65a7e99421df693ec.setContent(html_a2a6c5c41fda0de399232c9ab50f10a8);
+            
+        
+
+        marker_56f86595eed360326f2c30d25f5d81a9.bindPopup(popup_cc3acf527be61dd65a7e99421df693ec)
+        ;
+
+        
+    
+    
+            marker_56f86595eed360326f2c30d25f5d81a9.bindTooltip(
+                `<div>
+                     Mount Manipur (Mount Harriet peak)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_56f86595eed360326f2c30d25f5d81a9.setIcon(icon_d95b3550bd09b37bb8a0dfeaeda8c1e0);
+            
+    
+            var marker_13e6b5da795ffcd0ae0e2d9e4a41f384 = L.marker(
+                [11.7222, 92.7328],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_a6b1965b55ef0984c1b6ce9d6ea8f48d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMount Manipur (Mount Harriet peak)\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_13e6b5da795ffcd0ae0e2d9e4a41f384.setIcon(div_icon_a6b1965b55ef0984c1b6ce9d6ea8f48d);
+            
+    
+            var marker_0c9d45f90269fe621be9d0523bb1615d = L.marker(
+                [11.7201, 92.7334],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_2f911d499b38f2d10442c4bbfe8cf422 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_755523f85e7b916d05a577e2ded42a57 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04411d0a81f14c7c3ffa8b29a3275715 = $(`<div id="html_04411d0a81f14c7c3ffa8b29a3275715" style="width: 100.0%; height: 100.0%;">Mount Manipur National Park (alt ref)</div>`)[0];
+                popup_755523f85e7b916d05a577e2ded42a57.setContent(html_04411d0a81f14c7c3ffa8b29a3275715);
+            
+        
+
+        marker_0c9d45f90269fe621be9d0523bb1615d.bindPopup(popup_755523f85e7b916d05a577e2ded42a57)
+        ;
+
+        
+    
+    
+            marker_0c9d45f90269fe621be9d0523bb1615d.bindTooltip(
+                `<div>
+                     Mount Manipur National Park (alt ref)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0c9d45f90269fe621be9d0523bb1615d.setIcon(icon_2f911d499b38f2d10442c4bbfe8cf422);
+            
+    
+            var marker_c0bbc8c29746deeb4f75ded779fc1061 = L.marker(
+                [11.7201, 92.7334],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_0f8fa0014a9b533f37c09c701cc72a2e = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMount Manipur National Park (alt ref)\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_c0bbc8c29746deeb4f75ded779fc1061.setIcon(div_icon_0f8fa0014a9b533f37c09c701cc72a2e);
+            
+    
+            var marker_7a86d0d178e9aaa16a07e96b3dd1f94c = L.marker(
+                [11.585, 92.606],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_ac8d1bdb192f0e5721471c9489d21ecb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6e0631481ab7ca8afbaf00f46ecd6368 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa62b14d0b5f56c384fc564d2db46ef9 = $(`<div id="html_aa62b14d0b5f56c384fc564d2db46ef9" style="width: 100.0%; height: 100.0%;">Mahatma Gandhi Marine National Park</div>`)[0];
+                popup_6e0631481ab7ca8afbaf00f46ecd6368.setContent(html_aa62b14d0b5f56c384fc564d2db46ef9);
+            
+        
+
+        marker_7a86d0d178e9aaa16a07e96b3dd1f94c.bindPopup(popup_6e0631481ab7ca8afbaf00f46ecd6368)
+        ;
+
+        
+    
+    
+            marker_7a86d0d178e9aaa16a07e96b3dd1f94c.bindTooltip(
+                `<div>
+                     Mahatma Gandhi Marine National Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7a86d0d178e9aaa16a07e96b3dd1f94c.setIcon(icon_ac8d1bdb192f0e5721471c9489d21ecb);
+            
+    
+            var marker_29a8ce6da0155b4239621059c21568c0 = L.marker(
+                [11.585, 92.606],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_4f58fbe26740fd1e3e57dbd0b0222bce = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMahatma Gandhi Marine National Park\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_29a8ce6da0155b4239621059c21568c0.setIcon(div_icon_4f58fbe26740fd1e3e57dbd0b0222bce);
+            
+    
+            var marker_03bcd9163032ed9e43fa5472906d6d39 = L.marker(
+                [11.5958, 92.5904],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_319b9e0f4e18d8d86b444bb8b22782ba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b67649ebb0733e5935822a78a8506e0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9171031786773cd53c9dddb5c52d48c9 = $(`<div id="html_9171031786773cd53c9dddb5c52d48c9" style="width: 100.0%; height: 100.0%;">Wandoor Beach</div>`)[0];
+                popup_b67649ebb0733e5935822a78a8506e0a.setContent(html_9171031786773cd53c9dddb5c52d48c9);
+            
+        
+
+        marker_03bcd9163032ed9e43fa5472906d6d39.bindPopup(popup_b67649ebb0733e5935822a78a8506e0a)
+        ;
+
+        
+    
+    
+            marker_03bcd9163032ed9e43fa5472906d6d39.bindTooltip(
+                `<div>
+                     Wandoor Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_03bcd9163032ed9e43fa5472906d6d39.setIcon(icon_319b9e0f4e18d8d86b444bb8b22782ba);
+            
+    
+            var marker_f1515e77102078ed610ecd8afe91d72e = L.marker(
+                [11.5958, 92.5904],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_979a6dce87ad194a383ddd81aa0bd643 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eWandoor Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_f1515e77102078ed610ecd8afe91d72e.setIcon(div_icon_979a6dce87ad194a383ddd81aa0bd643);
+            
+    
+            var marker_cd520ccaf193a98619648b7b46f045e0 = L.marker(
+                [11.498, 92.657],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_df7975d6144b7dbafbb864fb8dcb82ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bedb01d5f21b8405d4537c202855dc42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_582851a67f4007d2ab68769a94f64b0e = $(`<div id="html_582851a67f4007d2ab68769a94f64b0e" style="width: 100.0%; height: 100.0%;">Jolly Buoy Island</div>`)[0];
+                popup_bedb01d5f21b8405d4537c202855dc42.setContent(html_582851a67f4007d2ab68769a94f64b0e);
+            
+        
+
+        marker_cd520ccaf193a98619648b7b46f045e0.bindPopup(popup_bedb01d5f21b8405d4537c202855dc42)
+        ;
+
+        
+    
+    
+            marker_cd520ccaf193a98619648b7b46f045e0.bindTooltip(
+                `<div>
+                     Jolly Buoy Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cd520ccaf193a98619648b7b46f045e0.setIcon(icon_df7975d6144b7dbafbb864fb8dcb82ab);
+            
+    
+            var marker_a46923a724aa601d9eaef6acd6ec4f83 = L.marker(
+                [11.498, 92.657],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_369179a999cc695ed6b102f65bfb245b = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eJolly Buoy Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_a46923a724aa601d9eaef6acd6ec4f83.setIcon(div_icon_369179a999cc695ed6b102f65bfb245b);
+            
+    
+            var marker_9e0c4ca611cf074e4811d2f8d0a2af2b = L.marker(
+                [11.55, 92.5917],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_c379026aee532d49ad3fca9ad884eb34 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_56f3b7249f1616db769644b454431d3a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4f29516b847fc0b2e9cd2f8a9956d6e4 = $(`<div id="html_4f29516b847fc0b2e9cd2f8a9956d6e4" style="width: 100.0%; height: 100.0%;">Red Skin Island</div>`)[0];
+                popup_56f3b7249f1616db769644b454431d3a.setContent(html_4f29516b847fc0b2e9cd2f8a9956d6e4);
+            
+        
+
+        marker_9e0c4ca611cf074e4811d2f8d0a2af2b.bindPopup(popup_56f3b7249f1616db769644b454431d3a)
+        ;
+
+        
+    
+    
+            marker_9e0c4ca611cf074e4811d2f8d0a2af2b.bindTooltip(
+                `<div>
+                     Red Skin Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9e0c4ca611cf074e4811d2f8d0a2af2b.setIcon(icon_c379026aee532d49ad3fca9ad884eb34);
+            
+    
+            var marker_eb2949825e1afba49c66f02d3281d035 = L.marker(
+                [11.55, 92.5917],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_579212a0c71fd78e616c8bda335188ec = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eRed Skin Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_eb2949825e1afba49c66f02d3281d035.setIcon(div_icon_579212a0c71fd78e616c8bda335188ec);
+            
+    
+            var marker_1843cbdfdbde6a62f06b915a5fa7914e = L.marker(
+                [11.2667, 92.7],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_f994f64dd38f411ff035ca38168f1be3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a5b555a470ddc11ce2470420693369f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf3be02df6f75fa091b791e75ee34c7c = $(`<div id="html_cf3be02df6f75fa091b791e75ee34c7c" style="width: 100.0%; height: 100.0%;">Cinque Island (group)</div>`)[0];
+                popup_a5b555a470ddc11ce2470420693369f3.setContent(html_cf3be02df6f75fa091b791e75ee34c7c);
+            
+        
+
+        marker_1843cbdfdbde6a62f06b915a5fa7914e.bindPopup(popup_a5b555a470ddc11ce2470420693369f3)
+        ;
+
+        
+    
+    
+            marker_1843cbdfdbde6a62f06b915a5fa7914e.bindTooltip(
+                `<div>
+                     Cinque Island (group)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1843cbdfdbde6a62f06b915a5fa7914e.setIcon(icon_f994f64dd38f411ff035ca38168f1be3);
+            
+    
+            var marker_ae79865d086769d4cc90086aa413f601 = L.marker(
+                [11.2667, 92.7],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_d0ce3a682f4d56b32140f5cfe1a6267e = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eCinque Island (group)\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_ae79865d086769d4cc90086aa413f601.setIcon(div_icon_d0ce3a682f4d56b32140f5cfe1a6267e);
+            
+    
+            var marker_f5c27b94c6d7734899f15bd801b6eeb6 = L.marker(
+                [13.1585, 93.0058],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_7a674737196bc52b1e9d9125cc1f72f1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_184aa5106910f6cb0a2bf14ef525bf22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c8ed1b37d366c0390bdd11b6e30e0b6 = $(`<div id="html_6c8ed1b37d366c0390bdd11b6e30e0b6" style="width: 100.0%; height: 100.0%;">Saddle Peak</div>`)[0];
+                popup_184aa5106910f6cb0a2bf14ef525bf22.setContent(html_6c8ed1b37d366c0390bdd11b6e30e0b6);
+            
+        
+
+        marker_f5c27b94c6d7734899f15bd801b6eeb6.bindPopup(popup_184aa5106910f6cb0a2bf14ef525bf22)
+        ;
+
+        
+    
+    
+            marker_f5c27b94c6d7734899f15bd801b6eeb6.bindTooltip(
+                `<div>
+                     Saddle Peak
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f5c27b94c6d7734899f15bd801b6eeb6.setIcon(icon_7a674737196bc52b1e9d9125cc1f72f1);
+            
+    
+            var marker_e0913f182bffb625320c1392d0671e5f = L.marker(
+                [13.1585, 93.0058],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_0392243445d9baff038bcda95fc10de1 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eSaddle Peak\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_e0913f182bffb625320c1392d0671e5f.setIcon(div_icon_0392243445d9baff038bcda95fc10de1);
+            
+    
+            var marker_d3e24608ff37fc03547a45ad94adb0ec = L.marker(
+                [13.15, 93.02],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_966765cbe6693c9c74b152177c56c2d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8aaedf329c3c452f6eaa19e452ddf86f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd09c07ca0072fad17d3965343846e64 = $(`<div id="html_fd09c07ca0072fad17d3965343846e64" style="width: 100.0%; height: 100.0%;">Saddle Peak National Park</div>`)[0];
+                popup_8aaedf329c3c452f6eaa19e452ddf86f.setContent(html_fd09c07ca0072fad17d3965343846e64);
+            
+        
+
+        marker_d3e24608ff37fc03547a45ad94adb0ec.bindPopup(popup_8aaedf329c3c452f6eaa19e452ddf86f)
+        ;
+
+        
+    
+    
+            marker_d3e24608ff37fc03547a45ad94adb0ec.bindTooltip(
+                `<div>
+                     Saddle Peak National Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d3e24608ff37fc03547a45ad94adb0ec.setIcon(icon_966765cbe6693c9c74b152177c56c2d0);
+            
+    
+            var marker_9d98835e135d7566f2e08b5d7547ff34 = L.marker(
+                [13.15, 93.02],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_5b2e98e69ddaef273b245ff08e35a990 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eSaddle Peak National Park\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9d98835e135d7566f2e08b5d7547ff34.setIcon(div_icon_5b2e98e69ddaef273b245ff08e35a990);
+            
+    
+            var marker_6af25af3d4dc28e5c9c3b26b50e2afdf = L.marker(
+                [13.25, 93.0],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_330dcf9d22751313a5881f3f99f339fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_842e428d091057cbd166bb5110de6c3c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b2fc7d3518ceabd27001e5bd7a19cb84 = $(`<div id="html_b2fc7d3518ceabd27001e5bd7a19cb84" style="width: 100.0%; height: 100.0%;">Diglipur</div>`)[0];
+                popup_842e428d091057cbd166bb5110de6c3c.setContent(html_b2fc7d3518ceabd27001e5bd7a19cb84);
+            
+        
+
+        marker_6af25af3d4dc28e5c9c3b26b50e2afdf.bindPopup(popup_842e428d091057cbd166bb5110de6c3c)
+        ;
+
+        
+    
+    
+            marker_6af25af3d4dc28e5c9c3b26b50e2afdf.bindTooltip(
+                `<div>
+                     Diglipur
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6af25af3d4dc28e5c9c3b26b50e2afdf.setIcon(icon_330dcf9d22751313a5881f3f99f339fc);
+            
+    
+            var marker_90144fc66562ff342403b67e2cca72f2 = L.marker(
+                [13.25, 93.0],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_2fe63018db01c2c6200e6d6ab44d372f = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eDiglipur\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_90144fc66562ff342403b67e2cca72f2.setIcon(div_icon_2fe63018db01c2c6200e6d6ab44d372f);
+            
+    
+            var marker_c9e5fafb48268caa85a1df7338181136 = L.marker(
+                [13.286, 93.058],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_4d1fec9b532a12db6da56e5ee175e6f4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_47e486c00be5e5ce9b3d0a2ba7e096bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a2050b01c94b91450bef7a1359b9720 = $(`<div id="html_7a2050b01c94b91450bef7a1359b9720" style="width: 100.0%; height: 100.0%;">Ross & Smith Islands</div>`)[0];
+                popup_47e486c00be5e5ce9b3d0a2ba7e096bd.setContent(html_7a2050b01c94b91450bef7a1359b9720);
+            
+        
+
+        marker_c9e5fafb48268caa85a1df7338181136.bindPopup(popup_47e486c00be5e5ce9b3d0a2ba7e096bd)
+        ;
+
+        
+    
+    
+            marker_c9e5fafb48268caa85a1df7338181136.bindTooltip(
+                `<div>
+                     Ross & Smith Islands
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c9e5fafb48268caa85a1df7338181136.setIcon(icon_4d1fec9b532a12db6da56e5ee175e6f4);
+            
+    
+            var marker_700a45912580e785c870afa9451442be = L.marker(
+                [13.286, 93.058],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_6a2c09e88c71ffe205e99dde1feeae24 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eRoss \u0026 Smith Islands\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_700a45912580e785c870afa9451442be.setIcon(div_icon_6a2c09e88c71ffe205e99dde1feeae24);
+            
+    
+            var marker_8913ac94ddf128fe9e812dc740beb05f = L.marker(
+                [13.2462, 93.0606],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_7f98a680f5fc876212c32e02580a25f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d9b7640b78d35cfcdc5dda3f789dcae0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_681fb62b02a623e55abac532e3f10b59 = $(`<div id="html_681fb62b02a623e55abac532e3f10b59" style="width: 100.0%; height: 100.0%;">Kalipur Beach</div>`)[0];
+                popup_d9b7640b78d35cfcdc5dda3f789dcae0.setContent(html_681fb62b02a623e55abac532e3f10b59);
+            
+        
+
+        marker_8913ac94ddf128fe9e812dc740beb05f.bindPopup(popup_d9b7640b78d35cfcdc5dda3f789dcae0)
+        ;
+
+        
+    
+    
+            marker_8913ac94ddf128fe9e812dc740beb05f.bindTooltip(
+                `<div>
+                     Kalipur Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8913ac94ddf128fe9e812dc740beb05f.setIcon(icon_7f98a680f5fc876212c32e02580a25f0);
+            
+    
+            var marker_84199e6d13b195e5287dc39db07b094b = L.marker(
+                [13.2462, 93.0606],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_3ba8cfc5486e57391967a3fc07d0b3e4 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eKalipur Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_84199e6d13b195e5287dc39db07b094b.setIcon(div_icon_3ba8cfc5486e57391967a3fc07d0b3e4);
+            
+    
+            var marker_8cd394e78d04069bb8c5f50fe2ffa87e = L.marker(
+                [12.5584, 92.9037],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_e68f1b90d24d81899c66ddfcaeb1b292 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_27318cf4c8f27660c472f3f0ba0addff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcb5bfebc2566a7b7bd544ad59934f45 = $(`<div id="html_bcb5bfebc2566a7b7bd544ad59934f45" style="width: 100.0%; height: 100.0%;">Amkunj Beach</div>`)[0];
+                popup_27318cf4c8f27660c472f3f0ba0addff.setContent(html_bcb5bfebc2566a7b7bd544ad59934f45);
+            
+        
+
+        marker_8cd394e78d04069bb8c5f50fe2ffa87e.bindPopup(popup_27318cf4c8f27660c472f3f0ba0addff)
+        ;
+
+        
+    
+    
+            marker_8cd394e78d04069bb8c5f50fe2ffa87e.bindTooltip(
+                `<div>
+                     Amkunj Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8cd394e78d04069bb8c5f50fe2ffa87e.setIcon(icon_e68f1b90d24d81899c66ddfcaeb1b292);
+            
+    
+            var marker_28818d2ea72d9521b27c5e41e9a70840 = L.marker(
+                [12.5584, 92.9037],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_79ab5a419c7477f1f9e5f6cedaf76a79 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eAmkunj Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_28818d2ea72d9521b27c5e41e9a70840.setIcon(div_icon_79ab5a419c7477f1f9e5f6cedaf76a79);
+            
+    
+            var marker_988d87a06f12fd8ff13dfb01b2495711 = L.marker(
+                [12.935, 92.88],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_2405d5f45900b16d3dd1ea86477db31b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ad1d9eba8afb046b3a71347916065ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06a04b13558080e7a7348d27cdf2fd8d = $(`<div id="html_06a04b13558080e7a7348d27cdf2fd8d" style="width: 100.0%; height: 100.0%;">Karmatang Beach</div>`)[0];
+                popup_5ad1d9eba8afb046b3a71347916065ff.setContent(html_06a04b13558080e7a7348d27cdf2fd8d);
+            
+        
+
+        marker_988d87a06f12fd8ff13dfb01b2495711.bindPopup(popup_5ad1d9eba8afb046b3a71347916065ff)
+        ;
+
+        
+    
+    
+            marker_988d87a06f12fd8ff13dfb01b2495711.bindTooltip(
+                `<div>
+                     Karmatang Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_988d87a06f12fd8ff13dfb01b2495711.setIcon(icon_2405d5f45900b16d3dd1ea86477db31b);
+            
+    
+            var marker_2faccf996efa432a6a5c4957d03588a0 = L.marker(
+                [12.935, 92.88],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_907799106a478d7017f9765b2cd30f67 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eKarmatang Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_2faccf996efa432a6a5c4957d03588a0.setIcon(div_icon_907799106a478d7017f9765b2cd30f67);
+            
+    
+            var marker_5458521bb7b19da0094c0b11c62ad93b = L.marker(
+                [12.9245, 92.9229],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_96c7f6bf1c6e07f9edaf23cb3f73c176 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2ed74b18e1d028e3e7012a510d49a4b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a398e8aada8b1660054becdc30f466a2 = $(`<div id="html_a398e8aada8b1660054becdc30f466a2" style="width: 100.0%; height: 100.0%;">Aves Island (Andaman and Nicobar Islands)</div>`)[0];
+                popup_2ed74b18e1d028e3e7012a510d49a4b3.setContent(html_a398e8aada8b1660054becdc30f466a2);
+            
+        
+
+        marker_5458521bb7b19da0094c0b11c62ad93b.bindPopup(popup_2ed74b18e1d028e3e7012a510d49a4b3)
+        ;
+
+        
+    
+    
+            marker_5458521bb7b19da0094c0b11c62ad93b.bindTooltip(
+                `<div>
+                     Aves Island (Andaman and Nicobar Islands)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5458521bb7b19da0094c0b11c62ad93b.setIcon(icon_96c7f6bf1c6e07f9edaf23cb3f73c176);
+            
+    
+            var marker_db5eff760428b0e802c33cf581d31b7a = L.marker(
+                [12.9245, 92.9229],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_f4e61b46b10d1929987f993454ae135d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eAves Island (Andaman and Nicobar Islands)\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_db5eff760428b0e802c33cf581d31b7a.setIcon(div_icon_f4e61b46b10d1929987f993454ae135d);
+            
+    
+            var marker_c3b582b01989017df56501b54efdce5a = L.marker(
+                [12.9694, 92.8783],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_6a363c5bbc3aba18b2f34aec66945996 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90bc04a522764dcca105689cbf74fba2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9353968ad7694878e6e21519aa8eddc4 = $(`<div id="html_9353968ad7694878e6e21519aa8eddc4" style="width: 100.0%; height: 100.0%;">Guitar Island</div>`)[0];
+                popup_90bc04a522764dcca105689cbf74fba2.setContent(html_9353968ad7694878e6e21519aa8eddc4);
+            
+        
+
+        marker_c3b582b01989017df56501b54efdce5a.bindPopup(popup_90bc04a522764dcca105689cbf74fba2)
+        ;
+
+        
+    
+    
+            marker_c3b582b01989017df56501b54efdce5a.bindTooltip(
+                `<div>
+                     Guitar Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c3b582b01989017df56501b54efdce5a.setIcon(icon_6a363c5bbc3aba18b2f34aec66945996);
+            
+    
+            var marker_b4fe047016c39e171ceca74f5a61bcbf = L.marker(
+                [12.9694, 92.8783],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_71dccb6c52f5fb0531e1df06ac39a41d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eGuitar Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b4fe047016c39e171ceca74f5a61bcbf.setIcon(div_icon_71dccb6c52f5fb0531e1df06ac39a41d);
+            
+    
+            var marker_b029bb67536011d24f01e53c630434d3 = L.marker(
+                [12.3811, 92.9211],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_74ab97edacd2cb39699a577e7cfdfebd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_924e810e8013ffb89d77eeecf2dcaef7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b5a65468646a7a9f503bbc989b5838e = $(`<div id="html_2b5a65468646a7a9f503bbc989b5838e" style="width: 100.0%; height: 100.0%;">Long Island</div>`)[0];
+                popup_924e810e8013ffb89d77eeecf2dcaef7.setContent(html_2b5a65468646a7a9f503bbc989b5838e);
+            
+        
+
+        marker_b029bb67536011d24f01e53c630434d3.bindPopup(popup_924e810e8013ffb89d77eeecf2dcaef7)
+        ;
+
+        
+    
+    
+            marker_b029bb67536011d24f01e53c630434d3.bindTooltip(
+                `<div>
+                     Long Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b029bb67536011d24f01e53c630434d3.setIcon(icon_74ab97edacd2cb39699a577e7cfdfebd);
+            
+    
+            var marker_94d44638df6a44bd2402ac654f95d792 = L.marker(
+                [12.3811, 92.9211],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_8581469c05a0dfbf19beb48bb8d85768 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eLong Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_94d44638df6a44bd2402ac654f95d792.setIcon(div_icon_8581469c05a0dfbf19beb48bb8d85768);
+            
+    
+            var marker_9c1b2c39d4b3a4368a3c81e4fbe46833 = L.marker(
+                [12.4149, 92.8902],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_8a512be7a78a90d60433def8d20b2ae1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3f006e3d4c6f855b7067933375ffcf0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc39c4f437bc81460ce42d930f27220f = $(`<div id="html_bc39c4f437bc81460ce42d930f27220f" style="width: 100.0%; height: 100.0%;">Lalaji bay beach</div>`)[0];
+                popup_b3f006e3d4c6f855b7067933375ffcf0.setContent(html_bc39c4f437bc81460ce42d930f27220f);
+            
+        
+
+        marker_9c1b2c39d4b3a4368a3c81e4fbe46833.bindPopup(popup_b3f006e3d4c6f855b7067933375ffcf0)
+        ;
+
+        
+    
+    
+            marker_9c1b2c39d4b3a4368a3c81e4fbe46833.bindTooltip(
+                `<div>
+                     Lalaji bay beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9c1b2c39d4b3a4368a3c81e4fbe46833.setIcon(icon_8a512be7a78a90d60433def8d20b2ae1);
+            
+    
+            var marker_1a405ca9465a9835a09261cd901414f2 = L.marker(
+                [12.4149, 92.8902],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_78378eeaf1c68d0576cdb47c208da2bd = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eLalaji bay beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_1a405ca9465a9835a09261cd901414f2.setIcon(div_icon_78378eeaf1c68d0576cdb47c208da2bd);
+            
+    
+            var marker_52e3cbb8500cb29015c170f1c7f45f47 = L.marker(
+                [12.4262, 92.9058],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_ca973db4899e0367c44d4f8fe639d4f9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b03ee3e33250907f0e87709d937aa4bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9b1396a7270a13fb07ea3ad18654b21 = $(`<div id="html_e9b1396a7270a13fb07ea3ad18654b21" style="width: 100.0%; height: 100.0%;">Mark Bay Beach</div>`)[0];
+                popup_b03ee3e33250907f0e87709d937aa4bd.setContent(html_e9b1396a7270a13fb07ea3ad18654b21);
+            
+        
+
+        marker_52e3cbb8500cb29015c170f1c7f45f47.bindPopup(popup_b03ee3e33250907f0e87709d937aa4bd)
+        ;
+
+        
+    
+    
+            marker_52e3cbb8500cb29015c170f1c7f45f47.bindTooltip(
+                `<div>
+                     Mark Bay Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_52e3cbb8500cb29015c170f1c7f45f47.setIcon(icon_ca973db4899e0367c44d4f8fe639d4f9);
+            
+    
+            var marker_f779f857f5d1e1b3c567001e98ce4c91 = L.marker(
+                [12.4262, 92.9058],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_2f8ec82cb0d1ae6c76086a263710c1fe = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMark Bay Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_f779f857f5d1e1b3c567001e98ce4c91.setIcon(div_icon_2f8ec82cb0d1ae6c76086a263710c1fe);
+            
+    
+            var marker_78560bc7e8b4852f77d2652b989a1d48 = L.marker(
+                [12.93, 92.89],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_b599a303b1b2ba0830fa5f596e783b31 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_421ea788ff177d4650fcbd2970de2368 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_326492402d32453219e8e6dc32ea7958 = $(`<div id="html_326492402d32453219e8e6dc32ea7958" style="width: 100.0%; height: 100.0%;">Mayabunder</div>`)[0];
+                popup_421ea788ff177d4650fcbd2970de2368.setContent(html_326492402d32453219e8e6dc32ea7958);
+            
+        
+
+        marker_78560bc7e8b4852f77d2652b989a1d48.bindPopup(popup_421ea788ff177d4650fcbd2970de2368)
+        ;
+
+        
+    
+    
+            marker_78560bc7e8b4852f77d2652b989a1d48.bindTooltip(
+                `<div>
+                     Mayabunder
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_78560bc7e8b4852f77d2652b989a1d48.setIcon(icon_b599a303b1b2ba0830fa5f596e783b31);
+            
+    
+            var marker_56827c8f4da9caf406af0414734abe4a = L.marker(
+                [12.93, 92.89],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_9cf50cadf3c279a9db1d974b31d493c9 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMayabunder\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_56827c8f4da9caf406af0414734abe4a.setIcon(div_icon_9cf50cadf3c279a9db1d974b31d493c9);
+            
+    
+            var marker_18b0e7ffb80124b2cf1dbe2c454ab5d2 = L.marker(
+                [12.5, 92.8667],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_0a8596cddc3a3802f25356252b8e9810 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ebe75527c1edf88c660671e2410c4fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0738cea717cacc66f5616197506805a0 = $(`<div id="html_0738cea717cacc66f5616197506805a0" style="width: 100.0%; height: 100.0%;">Rangat</div>`)[0];
+                popup_7ebe75527c1edf88c660671e2410c4fa.setContent(html_0738cea717cacc66f5616197506805a0);
+            
+        
+
+        marker_18b0e7ffb80124b2cf1dbe2c454ab5d2.bindPopup(popup_7ebe75527c1edf88c660671e2410c4fa)
+        ;
+
+        
+    
+    
+            marker_18b0e7ffb80124b2cf1dbe2c454ab5d2.bindTooltip(
+                `<div>
+                     Rangat
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_18b0e7ffb80124b2cf1dbe2c454ab5d2.setIcon(icon_0a8596cddc3a3802f25356252b8e9810);
+            
+    
+            var marker_a8533f13b9fd2cd579de11a96322ab81 = L.marker(
+                [12.5, 92.8667],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_871d7a19151e4fb2a3b3d132e0c50b3c = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eRangat\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_a8533f13b9fd2cd579de11a96322ab81.setIcon(div_icon_871d7a19151e4fb2a3b3d132e0c50b3c);
+            
+    
+            var marker_556fabfb535df53991755d6fa764c81f = L.marker(
+                [12.284, 93.858],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_2166edd993219ae19784e03b52dfb648 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad079e6d13b0b65c3b54556f8fd3511e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08e939fcf3b8309ea64d05d979fe84e5 = $(`<div id="html_08e939fcf3b8309ea64d05d979fe84e5" style="width: 100.0%; height: 100.0%;">Barren Island</div>`)[0];
+                popup_ad079e6d13b0b65c3b54556f8fd3511e.setContent(html_08e939fcf3b8309ea64d05d979fe84e5);
+            
+        
+
+        marker_556fabfb535df53991755d6fa764c81f.bindPopup(popup_ad079e6d13b0b65c3b54556f8fd3511e)
+        ;
+
+        
+    
+    
+            marker_556fabfb535df53991755d6fa764c81f.bindTooltip(
+                `<div>
+                     Barren Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_556fabfb535df53991755d6fa764c81f.setIcon(icon_2166edd993219ae19784e03b52dfb648);
+            
+    
+            var marker_57f119bb117d0e8e9a43f50a4fc72354 = L.marker(
+                [12.284, 93.858],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_89140c11ba820d3b57e5bbd748f4654d = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eBarren Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_57f119bb117d0e8e9a43f50a4fc72354.setIcon(div_icon_89140c11ba820d3b57e5bbd748f4654d);
+            
+    
+            var marker_602ef018a3fcb86e41135a2a5ab71bea = L.marker(
+                [13.45, 94.27],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_272193e6ad9d55feb65f5d116df81b05 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4db42bb59da6e859b8b7ca1489d30650 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06c0349ece80d3fdea2a91306b9e5ac7 = $(`<div id="html_06c0349ece80d3fdea2a91306b9e5ac7" style="width: 100.0%; height: 100.0%;">Narcondam Island</div>`)[0];
+                popup_4db42bb59da6e859b8b7ca1489d30650.setContent(html_06c0349ece80d3fdea2a91306b9e5ac7);
+            
+        
+
+        marker_602ef018a3fcb86e41135a2a5ab71bea.bindPopup(popup_4db42bb59da6e859b8b7ca1489d30650)
+        ;
+
+        
+    
+    
+            marker_602ef018a3fcb86e41135a2a5ab71bea.bindTooltip(
+                `<div>
+                     Narcondam Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_602ef018a3fcb86e41135a2a5ab71bea.setIcon(icon_272193e6ad9d55feb65f5d116df81b05);
+            
+    
+            var marker_5310990a5e0f872f7cc60b0b5ba4d9f3 = L.marker(
+                [13.45, 94.27],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_ec715ad685158cdcb372eebb90d19848 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eNarcondam Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_5310990a5e0f872f7cc60b0b5ba4d9f3.setIcon(div_icon_ec715ad685158cdcb372eebb90d19848);
+            
+    
+            var marker_470b4aae619c07454225d12531a24d91 = L.marker(
+                [7.0, 93.7333],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_2231573613325e9710dfa95edb8ba8ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_00e2b56d0081080064d4e6b728f32dc6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6e027668a52b06acdc5c12880e033f5 = $(`<div id="html_e6e027668a52b06acdc5c12880e033f5" style="width: 100.0%; height: 100.0%;">Great Nicobar</div>`)[0];
+                popup_00e2b56d0081080064d4e6b728f32dc6.setContent(html_e6e027668a52b06acdc5c12880e033f5);
+            
+        
+
+        marker_470b4aae619c07454225d12531a24d91.bindPopup(popup_00e2b56d0081080064d4e6b728f32dc6)
+        ;
+
+        
+    
+    
+            marker_470b4aae619c07454225d12531a24d91.bindTooltip(
+                `<div>
+                     Great Nicobar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_470b4aae619c07454225d12531a24d91.setIcon(icon_2231573613325e9710dfa95edb8ba8ff);
+            
+    
+            var marker_2b4b21c4f538e344607ed49039497731 = L.marker(
+                [7.0, 93.7333],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_897162d97053cd05caa252aa58995458 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eGreat Nicobar\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_2b4b21c4f538e344607ed49039497731.setIcon(div_icon_897162d97053cd05caa252aa58995458);
+            
+    
+            var marker_81c704e7ff630eeb950933578033f322 = L.marker(
+                [7.15, 93.833],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_822cb98c08cfbcd3cb545701eca89ada = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c7844fbf9c8272bfda0dab6e8bb7c31c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd7d93a7fe1a86edb37d82f44f1d8e94 = $(`<div id="html_bd7d93a7fe1a86edb37d82f44f1d8e94" style="width: 100.0%; height: 100.0%;">Campbell Bay National Park</div>`)[0];
+                popup_c7844fbf9c8272bfda0dab6e8bb7c31c.setContent(html_bd7d93a7fe1a86edb37d82f44f1d8e94);
+            
+        
+
+        marker_81c704e7ff630eeb950933578033f322.bindPopup(popup_c7844fbf9c8272bfda0dab6e8bb7c31c)
+        ;
+
+        
+    
+    
+            marker_81c704e7ff630eeb950933578033f322.bindTooltip(
+                `<div>
+                     Campbell Bay National Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_81c704e7ff630eeb950933578033f322.setIcon(icon_822cb98c08cfbcd3cb545701eca89ada);
+            
+    
+            var marker_80719eead350fe7676952d0f8fc8c6a7 = L.marker(
+                [7.15, 93.833],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_fa65fe772ae597b2294123e69f88e753 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eCampbell Bay National Park\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_80719eead350fe7676952d0f8fc8c6a7.setIcon(div_icon_fa65fe772ae597b2294123e69f88e753);
+            
+    
+            var marker_1cd182ce0b4d07c88e38ebd91f1b39ab = L.marker(
+                [11.6669, 92.761],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_5f8430f2f795cbc78c8698264233e68c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ee8599c926f721c09dffc9aea4242c60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_055c5bcf68fe9b772d92610014de7d17 = $(`<div id="html_055c5bcf68fe9b772d92610014de7d17" style="width: 100.0%; height: 100.0%;">Netaji Subhash Chandra Bose Island</div>`)[0];
+                popup_ee8599c926f721c09dffc9aea4242c60.setContent(html_055c5bcf68fe9b772d92610014de7d17);
+            
+        
+
+        marker_1cd182ce0b4d07c88e38ebd91f1b39ab.bindPopup(popup_ee8599c926f721c09dffc9aea4242c60)
+        ;
+
+        
+    
+    
+            marker_1cd182ce0b4d07c88e38ebd91f1b39ab.bindTooltip(
+                `<div>
+                     Netaji Subhash Chandra Bose Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1cd182ce0b4d07c88e38ebd91f1b39ab.setIcon(icon_5f8430f2f795cbc78c8698264233e68c);
+            
+    
+            var marker_b7ecf5b2bb50ed9d30e631c58baa028f = L.marker(
+                [11.6669, 92.761],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_57ddd4a3f02b421590f646f3e17fd5e9 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eNetaji Subhash Chandra Bose Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b7ecf5b2bb50ed9d30e631c58baa028f.setIcon(div_icon_57ddd4a3f02b421590f646f3e17fd5e9);
+            
+    
+            var marker_04cd8410c355418840b215ebcb19d1fe = L.marker(
+                [11.6602, 92.7002],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_dd55d58afbffd700152421387cd3cda2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f38c35f291b8ccf611daabb104a2b7fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86991017c10b248daa2440eed275427e = $(`<div id="html_86991017c10b248daa2440eed275427e" style="width: 100.0%; height: 100.0%;">Viper Island</div>`)[0];
+                popup_f38c35f291b8ccf611daabb104a2b7fa.setContent(html_86991017c10b248daa2440eed275427e);
+            
+        
+
+        marker_04cd8410c355418840b215ebcb19d1fe.bindPopup(popup_f38c35f291b8ccf611daabb104a2b7fa)
+        ;
+
+        
+    
+    
+            marker_04cd8410c355418840b215ebcb19d1fe.bindTooltip(
+                `<div>
+                     Viper Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_04cd8410c355418840b215ebcb19d1fe.setIcon(icon_dd55d58afbffd700152421387cd3cda2);
+            
+    
+            var marker_003a926c898759c08dd78f5ac7b261fe = L.marker(
+                [11.6602, 92.7002],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_2a98bdabc1aa1552eee70482a5625675 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eViper Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_003a926c898759c08dd78f5ac7b261fe.setIcon(div_icon_2a98bdabc1aa1552eee70482a5625675);
+            
+    
+            var marker_5c8c12bd3f0cc21b8d1d3ea87ed35686 = L.marker(
+                [11.395, 92.664],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_c07c4922409d05b564c7b89dee114fb7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cbaf7705a0b267eb79563fa09fb9c0c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_176f731a3496f184b3eb1294eda53150 = $(`<div id="html_176f731a3496f184b3eb1294eda53150" style="width: 100.0%; height: 100.0%;">Rutland Island</div>`)[0];
+                popup_cbaf7705a0b267eb79563fa09fb9c0c1.setContent(html_176f731a3496f184b3eb1294eda53150);
+            
+        
+
+        marker_5c8c12bd3f0cc21b8d1d3ea87ed35686.bindPopup(popup_cbaf7705a0b267eb79563fa09fb9c0c1)
+        ;
+
+        
+    
+    
+            marker_5c8c12bd3f0cc21b8d1d3ea87ed35686.bindTooltip(
+                `<div>
+                     Rutland Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5c8c12bd3f0cc21b8d1d3ea87ed35686.setIcon(icon_c07c4922409d05b564c7b89dee114fb7);
+            
+    
+            var marker_4f1407babed5a474f64d8ae291dc1428 = L.marker(
+                [11.395, 92.664],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_6390dd8ed33f9913ae80e0978dace507 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eRutland Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_4f1407babed5a474f64d8ae291dc1428.setIcon(div_icon_6390dd8ed33f9913ae80e0978dace507);
+            
+    
+            var marker_e0f0b33bfddedabf87d0acb2e657d402 = L.marker(
+                [11.6716, 92.7426],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_f86fa81e363a508602d47dbc00909f79 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b18c058ccd057f0430277973966e3ac3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55a8e3e181a1c29b683fed95c13b7679 = $(`<div id="html_55a8e3e181a1c29b683fed95c13b7679" style="width: 100.0%; height: 100.0%;">Naval Marine Museum Samudrika</div>`)[0];
+                popup_b18c058ccd057f0430277973966e3ac3.setContent(html_55a8e3e181a1c29b683fed95c13b7679);
+            
+        
+
+        marker_e0f0b33bfddedabf87d0acb2e657d402.bindPopup(popup_b18c058ccd057f0430277973966e3ac3)
+        ;
+
+        
+    
+    
+            marker_e0f0b33bfddedabf87d0acb2e657d402.bindTooltip(
+                `<div>
+                     Naval Marine Museum Samudrika
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e0f0b33bfddedabf87d0acb2e657d402.setIcon(icon_f86fa81e363a508602d47dbc00909f79);
+            
+    
+            var marker_6560d340ba70b009b533c46325f9dd49 = L.marker(
+                [11.6716, 92.7426],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_f1f3a3285671823186ed41cc07c33bfc = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eNaval Marine Museum Samudrika\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6560d340ba70b009b533c46325f9dd49.setIcon(div_icon_f1f3a3285671823186ed41cc07c33bfc);
+            
+    
+            var marker_a0ce3410fe38ecdbf8020ebccb99a90b = L.marker(
+                [11.6664, 92.7436],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_1fc1966188f045f0810df99e0587d2d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f08b3c7f75b0ea6dda8aa219bbaf20c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89d3c3ec597071006eed21a04a8fe787 = $(`<div id="html_89d3c3ec597071006eed21a04a8fe787" style="width: 100.0%; height: 100.0%;">Zonal Anthropological Museum</div>`)[0];
+                popup_f08b3c7f75b0ea6dda8aa219bbaf20c6.setContent(html_89d3c3ec597071006eed21a04a8fe787);
+            
+        
+
+        marker_a0ce3410fe38ecdbf8020ebccb99a90b.bindPopup(popup_f08b3c7f75b0ea6dda8aa219bbaf20c6)
+        ;
+
+        
+    
+    
+            marker_a0ce3410fe38ecdbf8020ebccb99a90b.bindTooltip(
+                `<div>
+                     Zonal Anthropological Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a0ce3410fe38ecdbf8020ebccb99a90b.setIcon(icon_1fc1966188f045f0810df99e0587d2d3);
+            
+    
+            var marker_4986da971152314d12a2ac2bd74f1ada = L.marker(
+                [11.6664, 92.7436],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_37a7814865834442704094ed201dceba = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eZonal Anthropological Museum\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_4986da971152314d12a2ac2bd74f1ada.setIcon(div_icon_37a7814865834442704094ed201dceba);
+            
+    
+            var marker_3e0984ee620e0d1cda9011eec5926456 = L.marker(
+                [11.6664, 92.7436],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_2c6ecbdf295f8e332dceefb0225ca921 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0e0273437e959452a8de707830d5f26b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a41228a79fe939410d158219960994ff = $(`<div id="html_a41228a79fe939410d158219960994ff" style="width: 100.0%; height: 100.0%;">anthropological museum</div>`)[0];
+                popup_0e0273437e959452a8de707830d5f26b.setContent(html_a41228a79fe939410d158219960994ff);
+            
+        
+
+        marker_3e0984ee620e0d1cda9011eec5926456.bindPopup(popup_0e0273437e959452a8de707830d5f26b)
+        ;
+
+        
+    
+    
+            marker_3e0984ee620e0d1cda9011eec5926456.bindTooltip(
+                `<div>
+                     anthropological museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3e0984ee620e0d1cda9011eec5926456.setIcon(icon_2c6ecbdf295f8e332dceefb0225ca921);
+            
+    
+            var marker_9778ca77df67d31dfc1013c3fc6d4b7d = L.marker(
+                [11.6664, 92.7436],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_5f489d317be8384a1517a76a3a459cc3 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eanthropological museum\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9778ca77df67d31dfc1013c3fc6d4b7d.setIcon(div_icon_5f489d317be8384a1517a76a3a459cc3);
+            
+    
+            var marker_8c18df77d1d7746158900c6cb5b3cb9e = L.marker(
+                [11.6735, 92.7426],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_d09855f4a9b0683b12ecc9daec8f0723 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_16942380db7cb2fd7986135cff7cc817 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c22534214efc3ed11e1c5245ae8b265 = $(`<div id="html_9c22534214efc3ed11e1c5245ae8b265" style="width: 100.0%; height: 100.0%;">Fisheries Musueum Cum Aquarium</div>`)[0];
+                popup_16942380db7cb2fd7986135cff7cc817.setContent(html_9c22534214efc3ed11e1c5245ae8b265);
+            
+        
+
+        marker_8c18df77d1d7746158900c6cb5b3cb9e.bindPopup(popup_16942380db7cb2fd7986135cff7cc817)
+        ;
+
+        
+    
+    
+            marker_8c18df77d1d7746158900c6cb5b3cb9e.bindTooltip(
+                `<div>
+                     Fisheries Musueum Cum Aquarium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8c18df77d1d7746158900c6cb5b3cb9e.setIcon(icon_d09855f4a9b0683b12ecc9daec8f0723);
+            
+    
+            var marker_9dd4e3b8006f8f12296e4298a6aac855 = L.marker(
+                [11.6735, 92.7426],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_f35fcd5f6eb393a63d8bd0cff0321874 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eFisheries Musueum Cum Aquarium\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9dd4e3b8006f8f12296e4298a6aac855.setIcon(div_icon_f35fcd5f6eb393a63d8bd0cff0321874);
+            
+    
+            var marker_3d74d40b7d91b445b9468f69f2c36bc4 = L.marker(
+                [11.668, 92.7483],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_ac93447ac15da107ef390812d68ad6d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e7cd4dca716cb20e4838cfdddfbdea74 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_01ef8f4d64db0c3f55d7c01e7ea7213a = $(`<div id="html_01ef8f4d64db0c3f55d7c01e7ea7213a" style="width: 100.0%; height: 100.0%;">Marina Park</div>`)[0];
+                popup_e7cd4dca716cb20e4838cfdddfbdea74.setContent(html_01ef8f4d64db0c3f55d7c01e7ea7213a);
+            
+        
+
+        marker_3d74d40b7d91b445b9468f69f2c36bc4.bindPopup(popup_e7cd4dca716cb20e4838cfdddfbdea74)
+        ;
+
+        
+    
+    
+            marker_3d74d40b7d91b445b9468f69f2c36bc4.bindTooltip(
+                `<div>
+                     Marina Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d74d40b7d91b445b9468f69f2c36bc4.setIcon(icon_ac93447ac15da107ef390812d68ad6d0);
+            
+    
+            var marker_42e398a92007d20472fb4a6beb26bf8e = L.marker(
+                [11.668, 92.7483],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_c854e414c4e3a56be5c5a3f92e4dc67a = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMarina Park\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_42e398a92007d20472fb4a6beb26bf8e.setIcon(div_icon_c854e414c4e3a56be5c5a3f92e4dc67a);
+            
+    
+            var marker_ab7280d9bdfc9ba8b383bf337ca0e931 = L.marker(
+                [11.682, 92.744],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_56e491a4e0a0aad60bd2c2b4433555b9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_38a284faf75b5729c095ee01ddf78a88 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_403b31a161d98c4c64162b77b4616cef = $(`<div id="html_403b31a161d98c4c64162b77b4616cef" style="width: 100.0%; height: 100.0%;">Aberdeen Jetty</div>`)[0];
+                popup_38a284faf75b5729c095ee01ddf78a88.setContent(html_403b31a161d98c4c64162b77b4616cef);
+            
+        
+
+        marker_ab7280d9bdfc9ba8b383bf337ca0e931.bindPopup(popup_38a284faf75b5729c095ee01ddf78a88)
+        ;
+
+        
+    
+    
+            marker_ab7280d9bdfc9ba8b383bf337ca0e931.bindTooltip(
+                `<div>
+                     Aberdeen Jetty
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ab7280d9bdfc9ba8b383bf337ca0e931.setIcon(icon_56e491a4e0a0aad60bd2c2b4433555b9);
+            
+    
+            var marker_789852dc4964df0054baa6ab86005484 = L.marker(
+                [11.682, 92.744],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_2591f2c7b0509724b0f56e4c6ebe0025 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eAberdeen Jetty\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_789852dc4964df0054baa6ab86005484.setIcon(div_icon_2591f2c7b0509724b0f56e4c6ebe0025);
+            
+    
+            var marker_347ebe5f08f10eb5314309a55fb19834 = L.marker(
+                [11.6647, 92.7407],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_5452168efea77fa10c2b6a27130918ce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_70f21ca6d29715512ff575ee0c958cf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83084fd9ad4bf5d647ab60b57bca473b = $(`<div id="html_83084fd9ad4bf5d647ab60b57bca473b" style="width: 100.0%; height: 100.0%;">Aberdeen Bazar</div>`)[0];
+                popup_70f21ca6d29715512ff575ee0c958cf5.setContent(html_83084fd9ad4bf5d647ab60b57bca473b);
+            
+        
+
+        marker_347ebe5f08f10eb5314309a55fb19834.bindPopup(popup_70f21ca6d29715512ff575ee0c958cf5)
+        ;
+
+        
+    
+    
+            marker_347ebe5f08f10eb5314309a55fb19834.bindTooltip(
+                `<div>
+                     Aberdeen Bazar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_347ebe5f08f10eb5314309a55fb19834.setIcon(icon_5452168efea77fa10c2b6a27130918ce);
+            
+    
+            var marker_a39d4afe4715dde223dafb8a7e80c447 = L.marker(
+                [11.6647, 92.7407],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_7232396789276660ef3f38b8be92b31b = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eAberdeen Bazar\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_a39d4afe4715dde223dafb8a7e80c447.setIcon(div_icon_7232396789276660ef3f38b8be92b31b);
+            
+    
+            var marker_308a1fecb379b2ed596958e43f32833c = L.marker(
+                [11.6756, 92.7452],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_296252604809b9ae3c9194cf4f1e5969 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d33eb973776f5c6ef284b36b7364d7c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9bb52aa6f008d6d2ba46d00e6e76ea6 = $(`<div id="html_b9bb52aa6f008d6d2ba46d00e6e76ea6" style="width: 100.0%; height: 100.0%;">Aberdeen Clock Tower</div>`)[0];
+                popup_d33eb973776f5c6ef284b36b7364d7c9.setContent(html_b9bb52aa6f008d6d2ba46d00e6e76ea6);
+            
+        
+
+        marker_308a1fecb379b2ed596958e43f32833c.bindPopup(popup_d33eb973776f5c6ef284b36b7364d7c9)
+        ;
+
+        
+    
+    
+            marker_308a1fecb379b2ed596958e43f32833c.bindTooltip(
+                `<div>
+                     Aberdeen Clock Tower
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_308a1fecb379b2ed596958e43f32833c.setIcon(icon_296252604809b9ae3c9194cf4f1e5969);
+            
+    
+            var marker_973c4d40e3598fe01291c04255887830 = L.marker(
+                [11.6756, 92.7452],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_7c696a8a8628fa4ba5ed7d011e128b2f = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eAberdeen Clock Tower\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_973c4d40e3598fe01291c04255887830.setIcon(div_icon_7c696a8a8628fa4ba5ed7d011e128b2f);
+            
+    
+            var marker_b778f305ccd9775a1648cac16f5b16e1 = L.marker(
+                [11.6419, 92.7657],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_0039b09ce3a431b67aa4e96833674b84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_885bbd722f3a54cab2596d2e901c6a70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_940aff9515f62d4f833f6eb70edec4b0 = $(`<div id="html_940aff9515f62d4f833f6eb70edec4b0" style="width: 100.0%; height: 100.0%;">Corbyn’s Cove Beach</div>`)[0];
+                popup_885bbd722f3a54cab2596d2e901c6a70.setContent(html_940aff9515f62d4f833f6eb70edec4b0);
+            
+        
+
+        marker_b778f305ccd9775a1648cac16f5b16e1.bindPopup(popup_885bbd722f3a54cab2596d2e901c6a70)
+        ;
+
+        
+    
+    
+            marker_b778f305ccd9775a1648cac16f5b16e1.bindTooltip(
+                `<div>
+                     Corbyn’s Cove Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b778f305ccd9775a1648cac16f5b16e1.setIcon(icon_0039b09ce3a431b67aa4e96833674b84);
+            
+    
+            var marker_8cb7041ce16596eaba4c62395acc135b = L.marker(
+                [11.6419, 92.7657],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_ad14e075e2b20cbd92ef114be071624f = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eCorbyn\u2019s Cove Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_8cb7041ce16596eaba4c62395acc135b.setIcon(div_icon_ad14e075e2b20cbd92ef114be071624f);
+            
+    
+            var marker_199184429c85f70eb49b9d55fe3678f3 = L.marker(
+                [11.6419, 92.7657],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_b2cedba4ceca670451eeec8af4500960 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c68e2bbcbbe3ef875af7193714978708 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5f972b75d581ef5a94b440bdf23570c = $(`<div id="html_a5f972b75d581ef5a94b440bdf23570c" style="width: 100.0%; height: 100.0%;">Corbyns Cove Beach</div>`)[0];
+                popup_c68e2bbcbbe3ef875af7193714978708.setContent(html_a5f972b75d581ef5a94b440bdf23570c);
+            
+        
+
+        marker_199184429c85f70eb49b9d55fe3678f3.bindPopup(popup_c68e2bbcbbe3ef875af7193714978708)
+        ;
+
+        
+    
+    
+            marker_199184429c85f70eb49b9d55fe3678f3.bindTooltip(
+                `<div>
+                     Corbyns Cove Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_199184429c85f70eb49b9d55fe3678f3.setIcon(icon_b2cedba4ceca670451eeec8af4500960);
+            
+    
+            var marker_0125e00f19cab98ca80aa1c51c9b3615 = L.marker(
+                [11.6419, 92.7657],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_a99c49b4e7f084a4e8e005276d4393f6 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eCorbyns Cove Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0125e00f19cab98ca80aa1c51c9b3615.setIcon(div_icon_a99c49b4e7f084a4e8e005276d4393f6);
+            
+    
+            var marker_c877560e6f7ec00524f21d4d063997e0 = L.marker(
+                [11.5033, 92.7032],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_6fd870b7c4b0341c7a80cebceeca5ed4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f2737eb86a7cd0974f01903970076ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7c0dd7f0ebaa811058891644e1012d8 = $(`<div id="html_e7c0dd7f0ebaa811058891644e1012d8" style="width: 100.0%; height: 100.0%;">Munda Pahad Beach</div>`)[0];
+                popup_8f2737eb86a7cd0974f01903970076ad.setContent(html_e7c0dd7f0ebaa811058891644e1012d8);
+            
+        
+
+        marker_c877560e6f7ec00524f21d4d063997e0.bindPopup(popup_8f2737eb86a7cd0974f01903970076ad)
+        ;
+
+        
+    
+    
+            marker_c877560e6f7ec00524f21d4d063997e0.bindTooltip(
+                `<div>
+                     Munda Pahad Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c877560e6f7ec00524f21d4d063997e0.setIcon(icon_6fd870b7c4b0341c7a80cebceeca5ed4);
+            
+    
+            var marker_1315ed3b57afd171048c35d66fa9c158 = L.marker(
+                [11.5033, 92.7032],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_4ee01553d5d79dd315d748a222467b40 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMunda Pahad Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_1315ed3b57afd171048c35d66fa9c158.setIcon(div_icon_4ee01553d5d79dd315d748a222467b40);
+            
+    
+            var marker_7071f19a0c4ff65a0ba7358fa9078484 = L.marker(
+                [11.518, 92.636],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_5e988fc8dd4edaf35708bccecd62fcd8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b4afa089254ec82e818af737c64355bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2797081ae10d18659d50e40d85a7002a = $(`<div id="html_2797081ae10d18659d50e40d85a7002a" style="width: 100.0%; height: 100.0%;">Collinpur Beach</div>`)[0];
+                popup_b4afa089254ec82e818af737c64355bc.setContent(html_2797081ae10d18659d50e40d85a7002a);
+            
+        
+
+        marker_7071f19a0c4ff65a0ba7358fa9078484.bindPopup(popup_b4afa089254ec82e818af737c64355bc)
+        ;
+
+        
+    
+    
+            marker_7071f19a0c4ff65a0ba7358fa9078484.bindTooltip(
+                `<div>
+                     Collinpur Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7071f19a0c4ff65a0ba7358fa9078484.setIcon(icon_5e988fc8dd4edaf35708bccecd62fcd8);
+            
+    
+            var marker_539e95fe1e86c29bc742d8fe641a1440 = L.marker(
+                [11.518, 92.636],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_88cfc2703d0344ba728e2fef435e03ba = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eCollinpur Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_539e95fe1e86c29bc742d8fe641a1440.setIcon(div_icon_88cfc2703d0344ba728e2fef435e03ba);
+            
+    
+            var marker_9ff246a2190b9f994671a16afdfe4505 = L.marker(
+                [11.5958, 92.5904],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_7483cc061f740285744d5742ce19422f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_de1395a4d427243ce7eb7a20d1b59c2f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08df2517ebd9b9d836a38cb690158079 = $(`<div id="html_08df2517ebd9b9d836a38cb690158079" style="width: 100.0%; height: 100.0%;">Wandoor Beach </div>`)[0];
+                popup_de1395a4d427243ce7eb7a20d1b59c2f.setContent(html_08df2517ebd9b9d836a38cb690158079);
+            
+        
+
+        marker_9ff246a2190b9f994671a16afdfe4505.bindPopup(popup_de1395a4d427243ce7eb7a20d1b59c2f)
+        ;
+
+        
+    
+    
+            marker_9ff246a2190b9f994671a16afdfe4505.bindTooltip(
+                `<div>
+                     Wandoor Beach 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9ff246a2190b9f994671a16afdfe4505.setIcon(icon_7483cc061f740285744d5742ce19422f);
+            
+    
+            var marker_3784969deca9058679233f16be8d6228 = L.marker(
+                [11.5958, 92.5904],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_b366ccd7da3c96b194b1515792b29693 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eWandoor Beach \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_3784969deca9058679233f16be8d6228.setIcon(div_icon_b366ccd7da3c96b194b1515792b29693);
+            
+    
+            var marker_1a54e47afd8e8b815bf6110e4b96a22b = L.marker(
+                [11.2667, 92.7],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_4048448168b1355e09c1dab82919f038 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_71674f012c4f5132b84d8d7692068860 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7417c1862886fd3d7816321f41a9c05 = $(`<div id="html_f7417c1862886fd3d7816321f41a9c05" style="width: 100.0%; height: 100.0%;">Cinque Island</div>`)[0];
+                popup_71674f012c4f5132b84d8d7692068860.setContent(html_f7417c1862886fd3d7816321f41a9c05);
+            
+        
+
+        marker_1a54e47afd8e8b815bf6110e4b96a22b.bindPopup(popup_71674f012c4f5132b84d8d7692068860)
+        ;
+
+        
+    
+    
+            marker_1a54e47afd8e8b815bf6110e4b96a22b.bindTooltip(
+                `<div>
+                     Cinque Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1a54e47afd8e8b815bf6110e4b96a22b.setIcon(icon_4048448168b1355e09c1dab82919f038);
+            
+    
+            var marker_337331266f5963dbbda05408277aad0a = L.marker(
+                [11.2667, 92.7],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_850e8483f785cf357821d28b70f2a287 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eCinque Island\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_337331266f5963dbbda05408277aad0a.setIcon(div_icon_850e8483f785cf357821d28b70f2a287);
+            
+    
+            var marker_c1a4e2988066ce8a89af262310a310fa = L.marker(
+                [12.9215, 92.8868],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_a0a460615aa20fdbb244f0622fff259e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3812fee29764cc30915db130d59e84de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00845d09ddafaa95376b75e06d440835 = $(`<div id="html_00845d09ddafaa95376b75e06d440835" style="width: 100.0%; height: 100.0%;">German Jetty</div>`)[0];
+                popup_3812fee29764cc30915db130d59e84de.setContent(html_00845d09ddafaa95376b75e06d440835);
+            
+        
+
+        marker_c1a4e2988066ce8a89af262310a310fa.bindPopup(popup_3812fee29764cc30915db130d59e84de)
+        ;
+
+        
+    
+    
+            marker_c1a4e2988066ce8a89af262310a310fa.bindTooltip(
+                `<div>
+                     German Jetty
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c1a4e2988066ce8a89af262310a310fa.setIcon(icon_a0a460615aa20fdbb244f0622fff259e);
+            
+    
+            var marker_18b429605fb2669408339080f7e70f82 = L.marker(
+                [12.9215, 92.8868],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_853d3a9f105df5226425e64b3e453ebe = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eGerman Jetty\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_18b429605fb2669408339080f7e70f82.setIcon(div_icon_853d3a9f105df5226425e64b3e453ebe);
+            
+    
+            var marker_baa14d3e7319fd2906e376e5bff8b8a6 = L.marker(
+                [11.6732, 92.7476],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_c697e3c99a9198180a3f8c26e72b4b84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c8adda398d38525c432451ab2fc26922 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d01abcba497dc89e0c65068e58c1171 = $(`<div id="html_8d01abcba497dc89e0c65068e58c1171" style="width: 100.0%; height: 100.0%;">Veer Savarkar Park</div>`)[0];
+                popup_c8adda398d38525c432451ab2fc26922.setContent(html_8d01abcba497dc89e0c65068e58c1171);
+            
+        
+
+        marker_baa14d3e7319fd2906e376e5bff8b8a6.bindPopup(popup_c8adda398d38525c432451ab2fc26922)
+        ;
+
+        
+    
+    
+            marker_baa14d3e7319fd2906e376e5bff8b8a6.bindTooltip(
+                `<div>
+                     Veer Savarkar Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_baa14d3e7319fd2906e376e5bff8b8a6.setIcon(icon_c697e3c99a9198180a3f8c26e72b4b84);
+            
+    
+            var marker_9df0e97e9ef9bd9e0005a4061012434b = L.marker(
+                [11.6732, 92.7476],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_b2d44de7a38dea40612052a1800882ca = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eVeer Savarkar Park\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9df0e97e9ef9bd9e0005a4061012434b.setIcon(div_icon_b2d44de7a38dea40612052a1800882ca);
+            
+    
+            var marker_a95b951a8e472e7ffa99947540982cad = L.marker(
+                [11.6631, 92.7463],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_a56a800669fce3a0dc8698c0e7ec5087 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f04e443861b001104e01eff13498a762 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e003a192f4267929068d7cdcbce22238 = $(`<div id="html_e003a192f4267929068d7cdcbce22238" style="width: 100.0%; height: 100.0%;">Murugan Temple</div>`)[0];
+                popup_f04e443861b001104e01eff13498a762.setContent(html_e003a192f4267929068d7cdcbce22238);
+            
+        
+
+        marker_a95b951a8e472e7ffa99947540982cad.bindPopup(popup_f04e443861b001104e01eff13498a762)
+        ;
+
+        
+    
+    
+            marker_a95b951a8e472e7ffa99947540982cad.bindTooltip(
+                `<div>
+                     Murugan Temple
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a95b951a8e472e7ffa99947540982cad.setIcon(icon_a56a800669fce3a0dc8698c0e7ec5087);
+            
+    
+            var marker_a22439e45e628515bf464a941a536722 = L.marker(
+                [11.6631, 92.7463],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_2b5dc90178b57c870a0d8caf3d8ad4ee = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMurugan Temple\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_a22439e45e628515bf464a941a536722.setIcon(div_icon_2b5dc90178b57c870a0d8caf3d8ad4ee);
+            
+    
+            var marker_148bc938bcc88e502d03610086c68c21 = L.marker(
+                [12.0933, 92.7445],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_74ae889c44e693c0aedb292305ba1afe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2cb31b290958ebb811836cdf426bb2b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e909eaf12294fa0b7f084885944c915 = $(`<div id="html_0e909eaf12294fa0b7f084885944c915" style="width: 100.0%; height: 100.0%;">Limestone Cave Baratang</div>`)[0];
+                popup_2cb31b290958ebb811836cdf426bb2b2.setContent(html_0e909eaf12294fa0b7f084885944c915);
+            
+        
+
+        marker_148bc938bcc88e502d03610086c68c21.bindPopup(popup_2cb31b290958ebb811836cdf426bb2b2)
+        ;
+
+        
+    
+    
+            marker_148bc938bcc88e502d03610086c68c21.bindTooltip(
+                `<div>
+                     Limestone Cave Baratang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_148bc938bcc88e502d03610086c68c21.setIcon(icon_74ae889c44e693c0aedb292305ba1afe);
+            
+    
+            var marker_25168b57e1f913ac82af22c774890d43 = L.marker(
+                [12.0933, 92.7445],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_4cbb6d0e1ebb367615354b46bea04495 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eLimestone Cave Baratang\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_25168b57e1f913ac82af22c774890d43.setIcon(div_icon_4cbb6d0e1ebb367615354b46bea04495);
+            
+    
+            var marker_e84e507403c99fa2a74c4e26333a010f = L.marker(
+                [11.6669, 92.7476],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_50a3688e06ce7219a4bc349089803ef3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_77437609d0c4e45127aeddd81fb6fbd9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_88e5d012f9cffc3204e37858a21fb5e7 = $(`<div id="html_88e5d012f9cffc3204e37858a21fb5e7" style="width: 100.0%; height: 100.0%;">Sri Vijaya Puram</div>`)[0];
+                popup_77437609d0c4e45127aeddd81fb6fbd9.setContent(html_88e5d012f9cffc3204e37858a21fb5e7);
+            
+        
+
+        marker_e84e507403c99fa2a74c4e26333a010f.bindPopup(popup_77437609d0c4e45127aeddd81fb6fbd9)
+        ;
+
+        
+    
+    
+            marker_e84e507403c99fa2a74c4e26333a010f.bindTooltip(
+                `<div>
+                     Sri Vijaya Puram
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e84e507403c99fa2a74c4e26333a010f.setIcon(icon_50a3688e06ce7219a4bc349089803ef3);
+            
+    
+            var marker_0bd58efa33d159a25f8990a542219f64 = L.marker(
+                [11.6669, 92.7476],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_1645489897a1519de4108638abc3f3d3 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eSri Vijaya Puram\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0bd58efa33d159a25f8990a542219f64.setIcon(div_icon_1645489897a1519de4108638abc3f3d3);
+            
+    
+            var marker_8905af08351cc02d874f438dee1a8457 = L.marker(
+                [11.6669, 92.7476],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_50112627867be2490303101e09ab8926 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_86e818b0e63c9180888a66a624da1683 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3cb93dc6a0d78b3f14231951a684383c = $(`<div id="html_3cb93dc6a0d78b3f14231951a684383c" style="width: 100.0%; height: 100.0%;">Makruzz Private Limited</div>`)[0];
+                popup_86e818b0e63c9180888a66a624da1683.setContent(html_3cb93dc6a0d78b3f14231951a684383c);
+            
+        
+
+        marker_8905af08351cc02d874f438dee1a8457.bindPopup(popup_86e818b0e63c9180888a66a624da1683)
+        ;
+
+        
+    
+    
+            marker_8905af08351cc02d874f438dee1a8457.bindTooltip(
+                `<div>
+                     Makruzz Private Limited
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8905af08351cc02d874f438dee1a8457.setIcon(icon_50112627867be2490303101e09ab8926);
+            
+    
+            var marker_1f99e68565fb2fd497d7a7b57104af44 = L.marker(
+                [11.6669, 92.7476],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_120eac95a72800cd232d672b1678aa78 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMakruzz Private Limited\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_1f99e68565fb2fd497d7a7b57104af44.setIcon(div_icon_120eac95a72800cd232d672b1678aa78);
+            
+    
+            var marker_5bc00a52bd60c6763ebfe54c3a446e45 = L.marker(
+                [10.65, 92.49],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_9b8218145fe1e71eabe34a521ae94b9f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c601f846de631a6c7bc6aae113fef705 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac915fdbf1336f0fdb6290ebcd7599c8 = $(`<div id="html_ac915fdbf1336f0fdb6290ebcd7599c8" style="width: 100.0%; height: 100.0%;">Little Andaman</div>`)[0];
+                popup_c601f846de631a6c7bc6aae113fef705.setContent(html_ac915fdbf1336f0fdb6290ebcd7599c8);
+            
+        
+
+        marker_5bc00a52bd60c6763ebfe54c3a446e45.bindPopup(popup_c601f846de631a6c7bc6aae113fef705)
+        ;
+
+        
+    
+    
+            marker_5bc00a52bd60c6763ebfe54c3a446e45.bindTooltip(
+                `<div>
+                     Little Andaman
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5bc00a52bd60c6763ebfe54c3a446e45.setIcon(icon_9b8218145fe1e71eabe34a521ae94b9f);
+            
+    
+            var marker_4d0cf6e3433d26c111b90aaa0fe674fa = L.marker(
+                [10.65, 92.49],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_17084cffabf9154d36aa1c3dde079f71 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eLittle Andaman\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_4d0cf6e3433d26c111b90aaa0fe674fa.setIcon(div_icon_17084cffabf9154d36aa1c3dde079f71);
+            
+    
+            var marker_99804497b5cf6d0476fd2e9525e98cb6 = L.marker(
+                [11.6878, 92.7238],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_7706a340b6a8ad965198367cc96b4e18 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f80d6994f83868880e57ee3881bc2007 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07b074969a35f3c79ab11ff1214bdc25 = $(`<div id="html_07b074969a35f3c79ab11ff1214bdc25" style="width: 100.0%; height: 100.0%;">Forest Museum</div>`)[0];
+                popup_f80d6994f83868880e57ee3881bc2007.setContent(html_07b074969a35f3c79ab11ff1214bdc25);
+            
+        
+
+        marker_99804497b5cf6d0476fd2e9525e98cb6.bindPopup(popup_f80d6994f83868880e57ee3881bc2007)
+        ;
+
+        
+    
+    
+            marker_99804497b5cf6d0476fd2e9525e98cb6.bindTooltip(
+                `<div>
+                     Forest Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_99804497b5cf6d0476fd2e9525e98cb6.setIcon(icon_7706a340b6a8ad965198367cc96b4e18);
+            
+    
+            var marker_a2e807da4666679b7ef87f76d9122b1a = L.marker(
+                [11.6878, 92.7238],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_d60806f2e9d9ca0418682530e92ab770 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eForest Museum\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_a2e807da4666679b7ef87f76d9122b1a.setIcon(div_icon_d60806f2e9d9ca0418682530e92ab770);
+            
+    
+            var marker_3d15d7f0d3231b3f52c22fae2e70faa0 = L.marker(
+                [11.7222, 92.7328],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_300ab11d949636638db159d855de8f9f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_77f964b375bf3e825d68a579d7d151a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_038def25075bcdec91d1516ded3a5a92 = $(`<div id="html_038def25075bcdec91d1516ded3a5a92" style="width: 100.0%; height: 100.0%;">Mount Harriet RV</div>`)[0];
+                popup_77f964b375bf3e825d68a579d7d151a4.setContent(html_038def25075bcdec91d1516ded3a5a92);
+            
+        
+
+        marker_3d15d7f0d3231b3f52c22fae2e70faa0.bindPopup(popup_77f964b375bf3e825d68a579d7d151a4)
+        ;
+
+        
+    
+    
+            marker_3d15d7f0d3231b3f52c22fae2e70faa0.bindTooltip(
+                `<div>
+                     Mount Harriet RV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d15d7f0d3231b3f52c22fae2e70faa0.setIcon(icon_300ab11d949636638db159d855de8f9f);
+            
+    
+            var marker_d61dd757552cdf48eddeceea60920a78 = L.marker(
+                [11.7222, 92.7328],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_a1244f359b1b288c18c96ff6dfcc48ca = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eMount Harriet RV\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d61dd757552cdf48eddeceea60920a78.setIcon(div_icon_a1244f359b1b288c18c96ff6dfcc48ca);
+            
+    
+            var marker_177f93d36812548d1084664455913414 = L.marker(
+                [11.9834, 92.9557],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_c78fad8c70ae4afc4b704ada6a8aea29 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c3136e6a11bee6c7466731ba8bb8d4f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f75eb2fd36e494de134f41863bff82e4 = $(`<div id="html_f75eb2fd36e494de134f41863bff82e4" style="width: 100.0%; height: 100.0%;">Radha Nagar Beach</div>`)[0];
+                popup_4c3136e6a11bee6c7466731ba8bb8d4f.setContent(html_f75eb2fd36e494de134f41863bff82e4);
+            
+        
+
+        marker_177f93d36812548d1084664455913414.bindPopup(popup_4c3136e6a11bee6c7466731ba8bb8d4f)
+        ;
+
+        
+    
+    
+            marker_177f93d36812548d1084664455913414.bindTooltip(
+                `<div>
+                     Radha Nagar Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_177f93d36812548d1084664455913414.setIcon(icon_c78fad8c70ae4afc4b704ada6a8aea29);
+            
+    
+            var marker_4946e20b2f009ab8372d849a21621d74 = L.marker(
+                [11.9834, 92.9557],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_e43a7c8698b5f3c769b27dd323b07ab7 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eRadha Nagar Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_4946e20b2f009ab8372d849a21621d74.setIcon(div_icon_e43a7c8698b5f3c769b27dd323b07ab7);
+            
+    
+            var marker_dab3766243fdbf1a5802862cc0fbe03b = L.marker(
+                [11.9981, 92.9454],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_2293cff801a1998684a19f8628fb322a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5a832910b34e2e2c6c51c134164cb740 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2433829daaf59407c83bd6f6cb06b3b = $(`<div id="html_d2433829daaf59407c83bd6f6cb06b3b" style="width: 100.0%; height: 100.0%;">Walking Path To Elephant Beach</div>`)[0];
+                popup_5a832910b34e2e2c6c51c134164cb740.setContent(html_d2433829daaf59407c83bd6f6cb06b3b);
+            
+        
+
+        marker_dab3766243fdbf1a5802862cc0fbe03b.bindPopup(popup_5a832910b34e2e2c6c51c134164cb740)
+        ;
+
+        
+    
+    
+            marker_dab3766243fdbf1a5802862cc0fbe03b.bindTooltip(
+                `<div>
+                     Walking Path To Elephant Beach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dab3766243fdbf1a5802862cc0fbe03b.setIcon(icon_2293cff801a1998684a19f8628fb322a);
+            
+    
+            var marker_b09853d8fd6b0373126aaf6627a5f64d = L.marker(
+                [11.9981, 92.9454],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_7d003a93ef78b3a672206cdcc5fd3dd0 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eWalking Path To Elephant Beach\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b09853d8fd6b0373126aaf6627a5f64d.setIcon(div_icon_7d003a93ef78b3a672206cdcc5fd3dd0);
+            
+    
+            var marker_6f8ffa5bbf049eefe239e668bf08fdd0 = L.marker(
+                [11.5, 92.6],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var icon_be09dbb4117d53596901999ce24a15e3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f67b73ff686e85da89980be99c649525 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c33fce201f967e735c9ebafec74dd5ae = $(`<div id="html_c33fce201f967e735c9ebafec74dd5ae" style="width: 100.0%; height: 100.0%;">Rani Jhansi Marine National Park</div>`)[0];
+                popup_f67b73ff686e85da89980be99c649525.setContent(html_c33fce201f967e735c9ebafec74dd5ae);
+            
+        
+
+        marker_6f8ffa5bbf049eefe239e668bf08fdd0.bindPopup(popup_f67b73ff686e85da89980be99c649525)
+        ;
+
+        
+    
+    
+            marker_6f8ffa5bbf049eefe239e668bf08fdd0.bindTooltip(
+                `<div>
+                     Rani Jhansi Marine National Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6f8ffa5bbf049eefe239e668bf08fdd0.setIcon(icon_be09dbb4117d53596901999ce24a15e3);
+            
+    
+            var marker_5f3662beed7fedfab0cb15b636d5ae90 = L.marker(
+                [11.5, 92.6],
+                {
+}
+            ).addTo(map_08779d68f6c1f5ed09cf5b0ef20a10c8);
+        
+    
+            var div_icon_60e125a85c0ca77b50b44540dbbe59c4 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 10pt; color: darkred; font-weight:bold\"\u003eRani Jhansi Marine National Park\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_5f3662beed7fedfab0cb15b636d5ae90.setIcon(div_icon_60e125a85c0ca77b50b44540dbbe59c4);
+            
+</script>
+</html>

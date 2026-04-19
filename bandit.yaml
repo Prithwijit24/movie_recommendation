@@ -1,0 +1,7 @@
+exclude_dirs:
+  - .venv
+  - notebooks
+  - artifacts
+  - reports
+skips:
+  - B311
